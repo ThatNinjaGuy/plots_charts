@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Generated chart outputs
+*_output.html
+*_output.png
+*_output.jpg
+*_output.svg
+pie_chart.html
+bar_chart.html
+line_chart.html
+*.png
+*.jpg
+*.svg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules (for MCP inspector testing)
+node_modules/
+
+# Temporary files
+*.tmp
+*.log
+

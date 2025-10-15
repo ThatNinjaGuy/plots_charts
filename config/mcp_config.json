@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "chart-plotter": {
+      "command": "python",
+      "args": ["/Users/deadshot/Desktop/Code/plots_charts/mcp_server.py"],
+      "env": {
+        "PYTHONPATH": "/Users/deadshot/Desktop/Code/plots_charts"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+plotly>=5.18.0
+kaleido>=0.2.1
+mcp>=0.1.0
+flask>=3.0.0
+flask-cors>=4.0.0
+
